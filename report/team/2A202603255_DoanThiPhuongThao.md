@@ -42,10 +42,10 @@ Hoàn thành gán nhãn tại sáu frame thuộc khúc cá nhân.
 | Frame | Số Cuboid |
 |---|---:|
 | 4 | 14 |
-| 5 | 14 |
-| 6 | 13 |
-| 7 | 12 |
-| 8 | 13 |
+| 5 | 15 |
+| 6 | 14 |
+| 7 | 13 |
+| 8 | 14 |
 | 9 | 12 |
 | **Tổng** | **78** |
 
@@ -213,3 +213,34 @@ Kết quả kiểm tra bằng công cụ Python không phát hiện trùng gid t
 Qua bài lab Day 26, cá nhân đã hiểu rõ hơn quy trình xây dựng dữ liệu Cuboid 3D theo chuỗi thời gian, cách liên kết vật thể thành Track và vai trò của gid trong việc duy trì danh tính đối tượng. Bài lab cũng giúp nâng cao kỹ năng kiểm soát chất lượng dữ liệu, phối hợp nhóm và quản lý phiên bản trên GitHub.
 
 Các sản phẩm cá nhân của hai Phase đã được đưa lên repository nhóm. Việc xác nhận chất lượng cuối cùng cần dựa trên kết quả kiểm chéo, đồng thuận gid và kiểm tra dữ liệu ghép của cả nhóm.
+
+## 6. C?p nh?t sau ki?m ch?o
+
+?? ti?p nh?n ph?n h?i ki?m ch?o t? ?inh ??c Hi?u v? c?p nh?t
+hai Phase t?i commit `4ffbd4d`.
+
+| Frame | V?n ?? | K?t qu? x? l? |
+|---|---|---|
+| 4 | Hai Pedestrian xa b?n ph?i b? l? l?ng | ?? ch?nh cao ??, ch? ki?m tr?c quan |
+| 5?6 | Pedestrian b?n tr?i b? l? l?ng | ?? ch?nh cao ?? |
+| 5?6 | Thi?u Pedestrian ??ng ri?ng | ?? b? sung |
+| 7?8 | ??ng b? Pedestrian gid 5 | ?? b? sung v?o Phase 1 |
+| 5 | Shape th?a thi?u gid | ?? lo?i b? kh?i Phase 2 |
+| 9 | Thi?u Pedestrian ??ng ri?ng | Ch?a b? sung v? v?ng kh?o s?t ch? c? 3 ?i?m LiDAR |
+
+### T?ng h?p k?t qu?
+
+| Ch? s? | Tr??c ki?m ch?o | Sau ch?nh s?a |
+|---|---:|---:|
+| T?ng Cuboid Phase 1 | 105 | 109 |
+| Cuboid c? nh?n Phase 1 | 78 | 82 |
+| Cuboid c? nh?n Phase 2 | 81 | 80 |
+| S? Track Phase 2 | 15 | 15 |
+| Thi?u gid | 1 | 0 |
+| Tr?ng gid trong frame | 0 | 0 |
+
+Hai b?n g?c trong th? m?c goc/ ???c gi? nguy?n.
+
+C?n x?c nh?n ch?nh l?ch 2 Cuboid gi?a hai Phase t?i F4 v? F5,
+??ng thu?n gid 5, gid 7/14 v? th?ng tin l?p gid 17 v?i nh?m.
+K?t qu? ki?m ch?o kh?c c?a Member 3 ch?a ???c x?c nh?n.
