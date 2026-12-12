@@ -11,9 +11,9 @@
 | P1 | 4 → 1 | 2 | 1 Pedestrian (vỉa hè bên trái ~23.0m, cạnh Pedestrian còn lại) | Sót vật — thiếu 1 Pedestrian so với cặp 2 người ở frame 0–1 | Đã sửa |
 | P1 | 4 → 1 | 3 | 5 khối tương tự frame 0–1 (2 Pedestrian xa bên phải, 2 Pedestrian bên trái, 1 Cyclist bên trái) | Cùng lỗi co ngắn theo điểm LiDAR, đáy lơ lửng không chạm mặt đường | Đã sửa |
 | P1 | 4 → 1 | 4 | 4 khối: 1 Pedestrian xa bên phải (~34.8m, người ở giữa ~35.2m đã chạm đất), 2 Pedestrian bên trái, 1 Cyclist bên trái | Khối bị co ngắn theo điểm LiDAR, đáy lơ lửng không chạm mặt đường | Đã sửa |
-| P1 | 1 → 2 | 4 | 2 Pedestrian (vỉa hè bên phải ở xa ~36.1m, 36.3m) | Khối bị co ngắn theo điểm LiDAR, đáy lơ lửng không chạm mặt đường | Chưa sửa |
-| P1 | 1 → 2 | 5-6 | 1 Pedestrian bên trái 2 người đang đi người bên phải gần mình nhất đang hơi lơ lửng | Hơi lơ lửng | Chưa sửa |
-| P1 | 1 → 2 | 5-6 và 9 | 1 Pedestrian (vỉa hè bên phải đứng 1 mình) | Không được box lên | Chưa sửa |
+| P1 | 1 → 2 | 4 | 2 Pedestrian (vỉa hè bên phải ở xa ~36.1m, 36.3m) | Khối bị co ngắn theo điểm LiDAR, đáy lơ lửng không chạm mặt đường | Đã sửa |
+| P1 | 1 → 2 | 5-6 | 1 Pedestrian bên trái 2 người đang đi người bên phải gần mình nhất đang hơi lơ lửng | Hơi lơ lửng | Đã sửa |
+| P1 | 1 → 2 | 5-6 và 9 | 1 Pedestrian (vỉa hè bên phải đứng 1 mình) | Không được box lên | Đã sửa (đã thêm frame 5–8; frame 9 LiDAR không quét được nên không gán) |
 | P1 | 3 → 4 | 18 | Car gần bên trái (x≈38.6–39.3, y≈6.4) | Xe bị che một phần nhỏ bởi van nên gán occlusion=1 | Đã sửa |
 | P1 | 3 → 4 | 18 | Car xa bên trái (x≈38.6–39.3, y≈6.4) | Khối hơi nhô lên so với mặt đất | Đã sửa |
 | P1 | 3 → 4 | 21 | Xe van | Phần view side thừa hơi rộng ở đuôi xe | Đã sửa |
