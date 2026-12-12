@@ -16,7 +16,7 @@
 | P1 | 1 → 2 | 5-6 và 9 | 1 Pedestrian (vỉa hè bên phải đứng 1 mình) | Không được box lên | Chưa sửa |
 | P1 | 3 → 4 | 18 | Car gần bên trái (x≈38.6–39.3, y≈6.4) | Xe bị che một phần nhỏ bởi van nên gán occlusion=1 | Chưa sửa |
 | P1 | 3 → 4 | 18 | Car xa bên trái (x≈38.6–39.3, y≈6.4) | Khối hơi nhô lên so với mặt đất | Chưa sửa |
-| P1 | 3 → 4 | 18 | Xe van | Phần view side thừa hơi rộng ở đuôi xe | Chưa sửa |
+| P1 | 3 → 4 | 21 | Xe van | Phần view side thừa hơi rộng ở đuôi xe | Chưa sửa |
 
 
 
