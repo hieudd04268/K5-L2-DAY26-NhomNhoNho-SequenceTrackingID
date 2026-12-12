@@ -14,9 +14,10 @@
 | P1 | 1 → 2 | 4 | 2 Pedestrian (vỉa hè bên phải ở xa ~36.1m, 36.3m) | Khối bị co ngắn theo điểm LiDAR, đáy lơ lửng không chạm mặt đường | Chưa sửa |
 | P1 | 1 → 2 | 5-6 | 1 Pedestrian bên trái 2 người đang đi người bên phải gần mình nhất đang hơi lơ lửng | Hơi lơ lửng | Chưa sửa |
 | P1 | 1 → 2 | 5-6 và 9 | 1 Pedestrian (vỉa hè bên phải đứng 1 mình) | Không được box lên | Chưa sửa |
-| P1 | 3 → 4 | 18 | Car gần bên trái (x≈38.6–39.3, y≈6.4) | Xe bị che một phần nhỏ bởi van nên gán occlusion=1 | Chưa sửa |
-| P1 | 3 → 4 | 18 | Car xa bên trái (x≈38.6–39.3, y≈6.4) | Khối hơi nhô lên so với mặt đất | Chưa sửa |
-| P1 | 3 → 4 | 21 | Xe van | Phần view side thừa hơi rộng ở đuôi xe | Chưa sửa |
+| P1 | 3 → 4 | 18 | Car gần bên trái (x≈38.6–39.3, y≈6.4) | Xe bị che một phần nhỏ bởi van nên gán occlusion=1 | Đã sửa |
+| P1 | 3 → 4 | 18 | Car xa bên trái (x≈38.6–39.3, y≈6.4) | Khối hơi nhô lên so với mặt đất | Đã sửa |
+| P1 | 3 → 4 | 21 | Xe van | Phần view side thừa hơi rộng ở đuôi xe | Đã sửa |
+| P1 | 4 → 4 (tự rà thêm) | 20 | Xe van | Phần view side thừa hơi rộng ở đuôi xe (tương tự frame 21) | Đã sửa |
 
 
 
