@@ -18,6 +18,8 @@
 | P1 | 3 → 4 | 18 | Car xa bên trái (x≈38.6–39.3, y≈6.4) | Khối hơi nhô lên so với mặt đất | Đã sửa |
 | P1 | 3 → 4 | 21 | Xe van | Phần view side thừa hơi rộng ở đuôi xe | Đã sửa |
 | P1 | 4 → 4 (tự rà thêm) | 20 | Xe van | Phần view side thừa hơi rộng ở đuôi xe (tương tự frame 21) | Đã sửa |
-
+| P2 | 2 → 3 | 9 | Pedestrian (x≈15.0, y≈-5.1) | Khác gid: M2 dùng 7, M3 dùng 14 | Chờ đồng thuận |
+| P2 | 2 → 3 | 9 | Car (x≈31.8, y≈6.2) | Khác gid: M2 dùng 17, M3 dùng 18 | Chờ đồng thuận |
+| P2 | 2 → 3 | 9 | Cyclist (gid 15) | Chiều dài lệch khoảng 30%: 1.80m và 2.34m | Chờ kiểm tra |
 
 
