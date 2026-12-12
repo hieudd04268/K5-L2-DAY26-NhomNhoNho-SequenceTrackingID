@@ -14,3 +14,4 @@ gid,lop,mo_ta,frame_dau,frame_cuoi,nguoi_cap
 14,Pedestrian,nhóm 5 người đi cùng chiều người bên ngoài cùng 5 người từ trái qua phải,0,4,1
 15,Cyclist,người đi xe đạp bên trái ngược chiều ~25m; F4 tai (25.3 4.2),0,4,1
 16,Pedestrian,2 người bên trái người phụ nữ bên cạnh người track ID 8,3,4,1
+17, Pedestrian, xe ngược chiều đang đỗ thứ 3 bên trái, 8,9,2
