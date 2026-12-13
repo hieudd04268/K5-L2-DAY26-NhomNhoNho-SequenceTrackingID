@@ -15,3 +15,4 @@ gid,lop,mo_ta,frame_dau,frame_cuoi,nguoi_cap
 15,Cyclist,người đi xe đạp bên trái ngược chiều ~25m; F4 tai (25.3 4.2),0,4,1
 16,Pedestrian,2 người bên trái người phụ nữ bên cạnh người track ID 8,0,4,1
 17,Car,xe ngược chiều đang đỗ thứ 3 bên trái,8,9,2
+18,Car,xe ô tô đỗ xa nhất bên trái đầu xe hướng cùng chiều với xe ego,18,24,4
