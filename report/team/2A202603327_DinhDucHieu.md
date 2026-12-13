@@ -117,4 +117,4 @@ Có một chỗ lệch: cô gái đi cạnh người gid 8 trong CVAT vẫn mang
 
 ### Bài học rút ra
 
-...
+- Khi ai push lên phải bảo nhóm là đã push lên để mọi người pull về không conflict và nếu thay đổi thì mọi người nên mỗi người 1 nhánh đẩy lên trước rồi nhóm sẽ phải tạo pull request để đẩy lên main tránh conflict
