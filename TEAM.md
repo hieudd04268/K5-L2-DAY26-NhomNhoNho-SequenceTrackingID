@@ -14,7 +14,7 @@ Số thứ tự (`STT`) trong bảng này phải khớp với tên tệp cá nh�
 | STT | Họ tên | MSSV | Email | Khúc (frame) | Vai trò |
 | --: | ------ | ---- | ----- | ------------ | ------- |
 |   1 | Đinh Đức Hiếu | 2A202603327 | dinhduchieu60@gmail.com | 0–4 | Trưởng nhóm: [TEAM.md](TEAM.md), chạy [tools/ghep.py](tools/ghep.py), quản lý repo, nộp form Phase 1 |
-|   2 | Doãn Thị Phương Thảo | 2A202603255 | ... | 4–9 | Giữ guideline: [QUYET_DINH.md](QUYET_DINH.md) |
+|   2 | Doãn Thị Phương Thảo | 2A202603255 | dthao18102004@gmail.com | 4–9 | Giữ guideline: [QUYET_DINH.md](QUYET_DINH.md) |
 |   3 | Lê Duy Bảo | 2A202603257 | duybaole2004@gmail.com | 9–15 | Giữ sổ ID: [SO_ID.csv](SO_ID.csv) |
 |   4 | Ngô Xuân Tùng | 2A202603225 | tunglaw1308@gmail.com | 15–24 | QC: [KIEM_CHEO.md](KIEM_CHEO.md), kiêm viết [group_report.md](report/team/group_report.md) và kiểm hướng/kích thước |
 
